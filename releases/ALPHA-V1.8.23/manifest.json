@@ -1,0 +1,105 @@
+{
+	"schema": 1,
+	"clientVersion": "1.8.23-alpha.1",
+	"releaseName": "ALPHA-V1.8.23",
+	"builds": [
+		{
+			"minecraft": "1.21",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21-fabric.jar",
+			"size": 1918664,
+			"sha256": "4b19cd883930a1f74c1a51d67ae32bdfb10e158c2a6807ffdacadf3f19d73722"
+		},
+		{
+			"minecraft": "1.21.1",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.1-fabric.jar",
+			"size": 1919940,
+			"sha256": "4f21d8735696fbd593484878c70006c39e2eecff4cfa003696be44b62b151209"
+		},
+		{
+			"minecraft": "1.21.10",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.10-fabric.jar",
+			"size": 1983202,
+			"sha256": "2aabb07add46863c7e09133c7dc4861d2501aad8db86a704b98f391589c87546"
+		},
+		{
+			"minecraft": "1.21.11",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.11-fabric.jar",
+			"size": 1988879,
+			"sha256": "d846fb0ea7f9b523848541b26435b9f94a3716095b31162b84095dc8fe6fc7eb"
+		},
+		{
+			"minecraft": "1.21.2",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.2-fabric.jar",
+			"size": 1922945,
+			"sha256": "00350f59b87f8563d331fd8caacfa3161ed80b7b2e88312bbf4a197ac8dfadad"
+		},
+		{
+			"minecraft": "1.21.3",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.3-fabric.jar",
+			"size": 1923197,
+			"sha256": "8bdd6e8a88b19e8bd932da7c41d1682a53fd3785f2d35ceef930826cc41e4bc5"
+		},
+		{
+			"minecraft": "1.21.4",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.4-fabric.jar",
+			"size": 1933690,
+			"sha256": "ab204942a6b818a3361a1edfbcb555e1439b5275fdf490539c01bb8098d638e6"
+		},
+		{
+			"minecraft": "1.21.4",
+			"loader": "forge",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.4-forge.jar",
+			"size": 1636624,
+			"sha256": "5c2fa694e297ebd70b6ab79ec82cbca27b37de90906ae95c1a2a359c84942aae"
+		},
+		{
+			"minecraft": "1.21.4",
+			"loader": "neoforge",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.4-neoforge.jar",
+			"size": 1637548,
+			"sha256": "1b0369daac7563d9c0665a2ade09010dc638c894034f58a970a055c516e85ee7"
+		},
+		{
+			"minecraft": "1.21.5",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.5-fabric.jar",
+			"size": 1930846,
+			"sha256": "8f1b59feb9e9228e44b505da90bb5334b23cdab22e4281e7ec544f295b56c838"
+		},
+		{
+			"minecraft": "1.21.6",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.6-fabric.jar",
+			"size": 1926034,
+			"sha256": "dac0a4b0ed997ebd9dc0acb7eef214cac84f583bdc70a2844c15ab44ccf02aa3"
+		},
+		{
+			"minecraft": "1.21.7",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.7-fabric.jar",
+			"size": 1926019,
+			"sha256": "33f75056ea5151afba1bb41f723a261b51851ef6fd4203e3fda2e3ba67209c85"
+		},
+		{
+			"minecraft": "1.21.8",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.8-fabric.jar",
+			"size": 1948889,
+			"sha256": "c7b832bb8b38d3c405d5b23410d85b15a4b40897d760607c88a2545e889deda3"
+		},
+		{
+			"minecraft": "1.21.9",
+			"loader": "fabric",
+			"file": "releases/ALPHA-V1.8.23/jars/hgn-client-1.21.9-fabric.jar",
+			"size": 1955721,
+			"sha256": "78fa39e8d9d1bae9f9cf744e28cfc88a1e10a44beb175fe374db49486ea1c48c"
+		}
+	]
+}
